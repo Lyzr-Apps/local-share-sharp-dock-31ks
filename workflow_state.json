@@ -1,0 +1,31 @@
+{
+  "workflow": {
+    "nodes": [
+      {"id": "input_node", "type": "Input", "label": "User Query", "nodeCategory": "input"},
+      {"id": "vault_assistant", "type": "Agent", "label": "Vault Assistant Agent", "nodeCategory": "agent"},
+      {"id": "output_node", "type": "Output", "label": "Assistant Response", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input_node", "target": "vault_assistant"},
+      {"source": "vault_assistant", "target": "output_node"}
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "699c2d21225ba863a7b10627",
+      "name": "Vault Assistant Agent",
+      "node_id": "vault_assistant",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 1,
+      "agent_type": "json",
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false,
+        "knowledge_base": false
+      }
+    }
+  ]
+}

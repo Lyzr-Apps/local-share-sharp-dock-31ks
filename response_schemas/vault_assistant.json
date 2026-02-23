@@ -1,0 +1,12 @@
+{
+  "agent_name": "Vault Assistant Agent",
+  "agent_id": "699c2d21225ba863a7b10627",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "answer": "string - The main answer to the user's query",
+    "results": "array - Relevant items found (images, logs, folders, users). Each item has: name (string), type (string: image|folder|log_entry|user), details (string)",
+    "suggestion": "string - Optional suggestion for the user"
+  }
+}

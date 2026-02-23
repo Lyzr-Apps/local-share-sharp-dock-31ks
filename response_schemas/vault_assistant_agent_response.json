@@ -1,0 +1,30 @@
+{
+  "agent_name": "Vault Assistant Agent",
+  "agent_id": "699c2d21225ba863a7b10627",
+  "description": "Helps users search images via natural language, summarize access logs, suggest folder organization, and answer questions about shared content and permissions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "results": [
+      {
+        "name": "string",
+        "type": "string",
+        "details": "string"
+      }
+    ],
+    "suggestion": "string"
+  },
+  "example_response": {
+    "answer": "The main answer to the user's query",
+    "results": [
+      {
+        "name": "Name of the item",
+        "type": "Type: image, folder, log_entry, user",
+        "details": "Additional details about the item"
+      }
+    ],
+    "suggestion": "Optional suggestion for the user"
+  }
+}
